@@ -1,7 +1,7 @@
 # AudioZavod 0.024: бесплатный аудиоредактор с AI для Windows — установщик, ffmpeg в комплекте и 5 языков
 
 Статус: обновлено под 0.024 (28.12.2026)
-Опубликовано: https://vk.com/@bolik_online-audiozavod-0019-besplatnyi-audioredaktor-s-ai-dlya-windows-b
+Опубликовано: https://vk.com/@bolik_online-audiozavod-0024-besplatnyi-audioredaktor-s-ai-dlya-windows-u
 Сообщество: «Bolik online» — https://vk.com/bolik_online
 Обложка: `../../platforms/templates/article_audiozavod_vk_1280x720.png` (запасной вариант — `../../platforms/templates/program_audiozavod_1280x720.png`)
 Скриншоты для вставки: `../../screenshots/editor.png`, `../../screenshots/ai.png`, `../../screenshots/transcript.png`, `../../screenshots/inspector.png`, `../../screenshots/help.png`, `../../screenshots/theme-dark.png`, `../../screenshots/theme-light.png`

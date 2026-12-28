@@ -1,7 +1,7 @@
 # AudioZavod 0.024 — анонс для ВКонтакте
 
 Статус: обновлено под 0.024 (28.12.2026)
-Опубликовано: https://vk.com/wall-191694388_6
+Опубликовано: https://vk.com/wall-191694388_11
 Сообщество: «Bolik online» — https://vk.com/bolik_online
 Картинка к посту: `../../platforms/templates/program_audiozavod_1280x720.png`
 Скриншоты для приложения (2–3 шт.): `../../screenshots/theme-dark.png`, `../../screenshots/theme-light.png`, `../../screenshots/editor.png`
