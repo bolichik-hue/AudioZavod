@@ -1,6 +1,7 @@
 # AudioZavod 0.019: бесплатный аудиоредактор с AI для Windows — без облака и подписок
 
-Статус: черновик для публикации; версия 0.019
+Статус: опубликовано 28.12.2026; версия 0.019
+Опубликовано: https://vk.com/@bolik_online-audiozavod-0019-besplatnyi-audioredaktor-s-ai-dlya-windows-b
 Сообщество: «Bolik online» — https://vk.com/bolik_online
 Обложка: `../../platforms/templates/article_audiozavod_vk_1280x720.png` (запасной вариант — `../../platforms/templates/program_audiozavod_1280x720.png`)
 Скриншоты для вставки: `../../screenshots/editor.png`, `../../screenshots/ai.png`, `../../screenshots/transcript.png`, `../../screenshots/inspector.png`, `../../screenshots/help.png`

@@ -1,6 +1,7 @@
 # AudioZavod 0.019 — анонс для ВКонтакте
 
-Статус: черновик для публикации; версия 0.019
+Статус: опубликовано 28.12.2026 (текст, без фото); версия 0.019
+Опубликовано: https://vk.com/wall-191694388_6
 Сообщество: «Bolik online» — https://vk.com/bolik_online
 Картинка к посту: `../../platforms/templates/program_audiozavod_1280x720.png`
 Скриншоты для приложения (2–3 шт.): `../../screenshots/editor.png`, `../../screenshots/ai.png`, `../../screenshots/transcript.png`

@@ -34,7 +34,7 @@
 
 **AudioZavod** — бесплатный локальный аудиоредактор с AI для Windows: неразрушающий многодорожечный монтаж, 11 встроенных эффектов, VST3- и VST2-плагины, автоматизация, запись с микрофона и AI-модули — транскрипция Whisper, удаление пауз, шумоподавление, разделение на стемы, анализ микса и озвучка. Вся обработка идёт на вашем компьютере: файлы никуда не загружаются.
 
-**Скачать:** [страница на сайте](https://bolik.online/audiozavod.php) · [архив 0.019](https://bolik.online/Utilits/Audio_zavod/AudioZavod-0.019-win64.zip) · [манифест версий](https://bolik.online/Utilits/Audio_zavod/version.json)
+**Скачать:** [страница на сайте](https://bolik.online/audiozavod.php) · [архив 0.019](https://bolik.online/Utilits/Audio_zavod/AudioZavod-0.019-win64.zip) · [манифест версий](https://bolik.online/Utilits/Audio_zavod/version.json) · [GitHub](https://github.com/bolichik-hue/AudioZavod)
 
 ### Возможности
 
@@ -101,7 +101,7 @@ Get-FileHash .\AudioZavod-0.019-win64.zip -Algorithm SHA256
 
 **AudioZavod** is a free local audio editor with AI for Windows: non-destructive multi-track editing, 11 built-in effects, VST3 and VST2 plugins, automation, microphone recording and AI modules — Whisper transcription, silence removal, noise reduction, stem separation, mix analysis and voice-over. All processing happens on your computer: your files are never uploaded anywhere.
 
-**Download:** [website page](https://bolik.online/audiozavod.php) · [0.019 archive](https://bolik.online/Utilits/Audio_zavod/AudioZavod-0.019-win64.zip) · [version manifest](https://bolik.online/Utilits/Audio_zavod/version.json)
+**Download:** [website page](https://bolik.online/audiozavod.php) · [0.019 archive](https://bolik.online/Utilits/Audio_zavod/AudioZavod-0.019-win64.zip) · [version manifest](https://bolik.online/Utilits/Audio_zavod/version.json) · [GitHub](https://github.com/bolichik-hue/AudioZavod)
 
 ### Features
 
@@ -168,7 +168,7 @@ Free software for Windows (freeware). The source code is not published separatel
 
 **AudioZavod** ist ein kostenloser lokaler Audio-Editor mit KI für Windows: zerstörungsfreier Mehrspur-Schnitt, 11 integrierte Effekte, VST3- und VST2-Plugins, Automation, Mikrofonaufnahme und KI-Module — Whisper-Transkription, Pausen entfernen, Rauschunterdrückung, Stem-Trennung, Mix-Analyse und Sprachausgabe. Die gesamte Verarbeitung erfolgt auf Ihrem Computer: Dateien werden nirgendwohin hochgeladen.
 
-**Herunterladen:** [Seite auf der Website](https://bolik.online/audiozavod.php) · [Archiv 0.019](https://bolik.online/Utilits/Audio_zavod/AudioZavod-0.019-win64.zip) · [Versionsmanifest](https://bolik.online/Utilits/Audio_zavod/version.json)
+**Herunterladen:** [Seite auf der Website](https://bolik.online/audiozavod.php) · [Archiv 0.019](https://bolik.online/Utilits/Audio_zavod/AudioZavod-0.019-win64.zip) · [Versionsmanifest](https://bolik.online/Utilits/Audio_zavod/version.json) · [GitHub](https://github.com/bolichik-hue/AudioZavod)
 
 ### Funktionen
 
@@ -235,7 +235,7 @@ Kostenlose Software für Windows (Freeware). Der Quellcode wird nicht separat ve
 
 **AudioZavod** es un editor de audio local y gratuito con IA para Windows: edición multipista no destructiva, 11 efectos integrados, plugins VST3 y VST2, automatización, grabación con micrófono y módulos de IA — transcripción con Whisper, eliminación de silencios, reducción de ruido, separación de stems, análisis de mezcla y locución. Todo el procesamiento ocurre en tu ordenador: los archivos nunca se suben a ningún sitio.
 
-**Descargar:** [página en el sitio](https://bolik.online/audiozavod.php) · [archivo 0.019](https://bolik.online/Utilits/Audio_zavod/AudioZavod-0.019-win64.zip) · [manifiesto de versiones](https://bolik.online/Utilits/Audio_zavod/version.json)
+**Descargar:** [página en el sitio](https://bolik.online/audiozavod.php) · [archivo 0.019](https://bolik.online/Utilits/Audio_zavod/AudioZavod-0.019-win64.zip) · [manifiesto de versiones](https://bolik.online/Utilits/Audio_zavod/version.json) · [GitHub](https://github.com/bolichik-hue/AudioZavod)
 
 ### Funciones
 
@@ -302,7 +302,7 @@ Software gratuito para Windows (freeware). El código fuente no se publica por s
 
 **AudioZavod** 是一款免费的 Windows 本地 AI 音频编辑器：无损多轨编辑、11 种内置效果器、VST3 与 VST2 插件、自动化、麦克风录音，以及 AI 模块——Whisper 转录、删除静音、降噪、分轨、混音分析和配音。所有处理都在你的电脑上完成，文件不会上传到任何地方。
 
-**下载：** [网站页面](https://bolik.online/audiozavod.php) · [0.019 压缩包](https://bolik.online/Utilits/Audio_zavod/AudioZavod-0.019-win64.zip) · [版本清单](https://bolik.online/Utilits/Audio_zavod/version.json)
+**下载：** [网站页面](https://bolik.online/audiozavod.php) · [0.019 压缩包](https://bolik.online/Utilits/Audio_zavod/AudioZavod-0.019-win64.zip) · [版本清单](https://bolik.online/Utilits/Audio_zavod/version.json) · [GitHub](https://github.com/bolichik-hue/AudioZavod)
 
 ### 功能
 

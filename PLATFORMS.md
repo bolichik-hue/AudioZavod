@@ -18,7 +18,7 @@
 - **Скачать (прямой архив):** https://bolik.online/Utilits/Audio_zavod/AudioZavod-0.019-win64.zip
 - **Архив:** `AudioZavod-0.019-win64.zip`, 478 610 067 байт (~478,6 МБ)
 - **SHA-256:** `716b4767680aa030422919058b3359904c1c1fbdce17a25437b724e41f314395`
-- **GitHub:** репозитория AudioZavod нет (у `bolichik-hue` только `VideoTools`, `scoop-bucket`, `chocolatey-videotools`, `winget-pkgs`)
+- **GitHub:** https://github.com/bolichik-hue/AudioZavod (создан 28.12.2026); релиз v0.019: https://github.com/bolichik-hue/AudioZavod/releases/tag/v0.019
 - **Скриншоты:** `screenshots\editor.png`, `ai.png`, `transcript.png`, `export.png`, `inspector.png`, `help.png`, `updates.png`, `account.png`, `timeline.png`, `toolbar.png`
 - **Карточки программы:** `platforms\templates\program_audiozavod_1280x720.png`, `platform_audiozavod_1200x630.png`, обложки статей `article_audiozavod_vk_1280x720.png`, `article_audiozavod_dzen_1200x630.png`, иконка `platforms\templates\audiozavod-icon.png`
 
@@ -29,10 +29,11 @@
 | Сайт каталога (bolik.online / soft.bolik.online) | https://bolik.online/audiozavod.php | Работает: версия 0.019, 6 версий в истории, 8 скриншотов в галерее, онлайн-конвертер, счётчик Яндекс.Метрики № 115283958 | Обновить тексты страницы: там 7 AI-модулей вместо 15, нет VST2/MIDI/облака/спектрограммы/CLI |
 | Манифест версий | https://bolik.online/Utilits/Audio_zavod/version.json | Работает: latest 0.019, 6 версий (0.014–0.019), совпадает с локальным `version.json` | — |
 | Архив 0.019 | https://bolik.online/Utilits/Audio_zavod/AudioZavod-0.019-win64.zip | HTTP 200, `Content-Length` 478 610 067, SHA-256 совпадает | — |
-| GitHub — репозиторий | — | **Репозитория AudioZavod нет**; поиск по `bolichik-hue` → 0 | По аналогии с Video Tools: создать `bolichik-hue/AudioZavod` (README из `README.md`, скриншоты) и релиз с архивом |
+| GitHub — репозиторий | https://github.com/bolichik-hue/AudioZavod | Создан 28.12.2026 (публичный): `README.md` (5 языков), `LICENSE`, `PLATFORMS.md`, `articles/`, `platforms/`, `screenshots/`, `RELEASE_NOTES_0.019.md` | Social preview и описание репозитория при желании; поддерживать при релизах |
+| GitHub — релиз | https://github.com/bolichik-hue/AudioZavod/releases/tag/v0.019 | Опубликован 28.12.2026: `AudioZavod-0.019-win64.zip` (478 610 067 байт) | — |
 | GitHub — Scoop bucket / Chocolatey / winget | https://github.com/bolichik-hue/scoop-bucket · `chocolatey-videotools` · `winget-pkgs` | Пакеты есть только для Video Tools | Для AudioZavod не готовились |
-| ВКонтакте — сообщество | https://vk.com/bolik_online · id `-191694388` | Сообщество оформлено (общее для Bolik online); лонгрид и пост про AudioZavod — черновики; наличие старых постов про AudioZavod не проверено (VK_USER_TOKEN пуст, `wall.get` с ключом сообщества недоступен) | Опубликовать лонгрид и/или пост из `platforms\vk\longread.md` / `post.md` |
-| Дзен (Яндекс) | Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178 | Канал оформлен; статьи про AudioZavod — черновик `platforms\dzen\article.md`; публикации не проверялись | Опубликовать статью с обложкой и скриншотами |
+| ВКонтакте — сообщество | https://vk.com/bolik_online · id `-191694388` | Пост-анонс 0.019 опубликован 28.12.2026: https://vk.com/wall-191694388_6 (текст, без фото — ключ сообщества не умеет загружать фото в пост); лонгрид опубликован 28.12.2026 с обложкой: https://vk.com/@bolik_online-audiozavod-0019-besplatnyi-audioredaktor-s-ai-dlya-windows-b | При желании добавить к посту 3 скриншота через веб-интерфейс (нужен `VK_USER_TOKEN` или ручная загрузка) |
+| Дзен (Яндекс) | Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178 | Статья опубликована 28.12.2026: https://dzen.ru/a/azJJs3pg7k3v80c8 (текст с подзаголовками; без иллюстраций — картинки в редакторе не загружались) | При желании добавить обложку и скриншоты в Дзен-Студии; удалить старый черновик с дублем текста |
 | Habr | Аккаунт `bolichik` | Пауза: тексты нейросетевого происхождения отклоняются (п.4 Правил); актуально для любых программ | Не публиковать сгенерированный текст |
 | AlternativeTo | https://alternativeto.net/ | Заявки для AudioZavod нет | Подготовить карточку при необходимости |
 | Softpedia / MajorGeeks | — | Заявки для AudioZavod нет | — |
@@ -84,24 +85,30 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 
 - Сообщество: «Bolik online» — https://vk.com/bolik_online, id `-191694388`.
 - Материалы: `platforms\vk\longread.md`, `platforms\vk\post.md`, `platforms\vk\README.md`.
+- **Пост-анонс 0.019:** https://vk.com/wall-191694388_6 (28.12.2026, текст, без фото — `photos.getWallUploadServer` с ключом сообщества недоступен: нужен `VK_USER_TOKEN`).
+- **Лонгрид:** https://vk.com/@bolik_online-audiozavod-0019-besplatnyi-audioredaktor-s-ai-dlya-windows-b (28.12.2026, опубликован через веб-интерфейс, обложка — `article_audiozavod_vk_1280x720.png`).
 - UTM:
   - статья: `https://bolik.online/audiozavod.php?utm_source=vk&utm_medium=article&utm_campaign=audiozavod`
   - пост: `https://bolik.online/audiozavod.php?utm_source=vk&utm_medium=social&utm_campaign=audiozavod`
-- CLI: `..\..\vk.bolik.online` (`node vk.mjs check`, `node vk.mjs post "…" --attach "…"`). Ключ сообщества (`VK_TOKEN`) умеет `wall.post`; `wall.get` с ним недоступен (нужен `VK_USER_TOKEN`, сейчас пуст).
+- CLI: `..\..\vk.bolik.online` (`node vk.mjs check`, `node vk.mjs post "…"`). Ключ сообщества (`VK_TOKEN`) умеет `wall.post`; загрузка фото (`photos.getWallUploadServer`) и чтение стены (`wall.get`) требуют `VK_USER_TOKEN` (сейчас пуст).
 - Хештеги: `#AudioZavod #аудиоредактор #монтажзвука #подкасты #Windows #бесплатныепрограммы #bolikonline`.
 
 ### Дзен (Яндекс)
 
 - Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178.
 - Материалы: `platforms\dzen\article.md`, `platforms\dzen\README.md`.
+- **Статья:** https://dzen.ru/a/azJJs3pg7k3v80c8 (28.12.2026; текст с подзаголовками, без иллюстраций).
 - UTM: `https://bolik.online/audiozavod.php?utm_source=zen&utm_medium=article&utm_campaign=audiozavod`.
-- Публикация — через Дзен-Студию (обложка + скриншоты в редакторе).
+- Публикация — через Дзен-Студию (редактор Draft.js: заголовок и текст вставлены событиями paste; в «Черновиках» остался один старый черновик с дублем текста — удалить вручную).
 
 ### GitHub
 
-- Репозитория AudioZavod нет; аккаунт `bolichik-hue`. Для публикации по аналогии с Video Tools нужны: репозиторий `AudioZavod` с `README.md` (5 языков) и `screenshots/`, релиз с архивом `AudioZavod-0.019-win64.zip` (478,6 МБ), social preview.
-- Ссылки на GitHub в статьях **не давать**, пока репозиторий не создан.
+- Репозиторий: https://github.com/bolichik-hue/AudioZavod (публичный, создан 28.12.2026). Содержимое: `README.md` (5 языков), `LICENSE`, `PLATFORMS.md`, `RELEASE_NOTES_0.019.md`, `articles/analyst_brief.md`, `platforms/`, `screenshots/`.
+- Релиз: https://github.com/bolichik-hue/AudioZavod/releases/tag/v0.019 — `AudioZavod-0.019-win64.zip` (478 610 067 байт).
+- Ссылка на скачивание: https://github.com/bolichik-hue/AudioZavod/releases/latest .
+- Social preview и описание репозитория можно оформить в настройках (не задавались).
 
 ## Журнал изменений
 
 - **28.12.2026** — создан пакет публикации AudioZavod в `publisher\audiozavod`: `README.md` (5 языков), `PLATFORMS.md`, фактологический бриф (`articles\analyst_brief.md`), черновики статей для VK и Дзена, заметки по площадкам, скриншоты (10 шт.), карточки программы. Факты сверены: версия 0.019, архив 478 610 067 байт, SHA-256 `716b4767…`, 127+13 тестов, 15 AI-модулей, 11 встроенных эффектов.
+- **28.12.2026** — опубликовано: GitHub-репозиторий `bolichik-hue/AudioZavod` и релиз `v0.019` с архивом `AudioZavod-0.019-win64.zip`; пост ВКонтакте https://vk.com/wall-191694388_6 (текст); лонгрид ВКонтакте https://vk.com/@bolik_online-audiozavod-0019-besplatnyi-audioredaktor-s-ai-dlya-windows-b (с обложкой); статья в Дзене https://dzen.ru/a/azJJs3pg7k3v80c8.
