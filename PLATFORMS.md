@@ -32,7 +32,7 @@
 | GitHub — репозиторий | https://github.com/bolichik-hue/AudioZavod | Создан 28.12.2026 (публичный): `README.md` (5 языков), `LICENSE`, `PLATFORMS.md`, `articles/`, `platforms/`, `screenshots/`, `RELEASE_NOTES_0.019.md` | Social preview и описание репозитория при желании; поддерживать при релизах |
 | GitHub — релиз | https://github.com/bolichik-hue/AudioZavod/releases/tag/v0.019 | Опубликован 28.12.2026: `AudioZavod-0.019-win64.zip` (478 610 067 байт) | — |
 | GitHub — Scoop bucket / Chocolatey / winget | https://github.com/bolichik-hue/scoop-bucket · `chocolatey-videotools` · `winget-pkgs` | Пакеты есть только для Video Tools | Для AudioZavod не готовились |
-| ВКонтакте — сообщество | https://vk.com/bolik_online · id `-191694388` | Пост-анонс 0.019 опубликован 28.12.2026: https://vk.com/wall-191694388_6 (текст, без фото — ключ сообщества не умеет загружать фото в пост); лонгрид опубликован 28.12.2026 с обложкой: https://vk.com/@bolik_online-audiozavod-0019-besplatnyi-audioredaktor-s-ai-dlya-windows-b | При желании добавить к посту 3 скриншота через веб-интерфейс (нужен `VK_USER_TOKEN` или ручная загрузка) |
+| ВКонтакте — сообщество | https://vk.com/bolik_online · id `-191694388` | Пост-анонс 0.019 опубликован 28.12.2026: https://vk.com/wall-191694388_6 (с 3 скриншотами: editor.png, ai.png, transcript.png — добавлены через веб-интерфейс 28.12.2026); лонгрид опубликован 28.12.2026 с обложкой: https://vk.com/@bolik_online-audiozavod-0019-besplatnyi-audioredaktor-s-ai-dlya-windows-b | — |
 | Дзен (Яндекс) | Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178 | Статья опубликована 28.12.2026: https://dzen.ru/a/azJJs3pg7k3v80c8 (текст с подзаголовками; без иллюстраций — картинки в редакторе не загружались) | При желании добавить обложку и скриншоты в Дзен-Студии; удалить старый черновик с дублем текста |
 | Habr | Аккаунт `bolichik` | Пауза: тексты нейросетевого происхождения отклоняются (п.4 Правил); актуально для любых программ | Не публиковать сгенерированный текст |
 | AlternativeTo | https://alternativeto.net/ | Заявки для AudioZavod нет | Подготовить карточку при необходимости |
@@ -85,7 +85,7 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 
 - Сообщество: «Bolik online» — https://vk.com/bolik_online, id `-191694388`.
 - Материалы: `platforms\vk\longread.md`, `platforms\vk\post.md`, `platforms\vk\README.md`.
-- **Пост-анонс 0.019:** https://vk.com/wall-191694388_6 (28.12.2026, текст, без фото — `photos.getWallUploadServer` с ключом сообщества недоступен: нужен `VK_USER_TOKEN`).
+- **Пост-анонс 0.019:** https://vk.com/wall-191694388_6 (28.12.2026; 3 скриншота — `editor.png`, `ai.png`, `transcript.png` — добавлены через веб-интерфейс редактирования поста 28.12.2026; API-ключ сообщества загрузку фото не поддерживает, нужен `VK_USER_TOKEN`).
 - **Лонгрид:** https://vk.com/@bolik_online-audiozavod-0019-besplatnyi-audioredaktor-s-ai-dlya-windows-b (28.12.2026, опубликован через веб-интерфейс, обложка — `article_audiozavod_vk_1280x720.png`).
 - UTM:
   - статья: `https://bolik.online/audiozavod.php?utm_source=vk&utm_medium=article&utm_campaign=audiozavod`
@@ -112,3 +112,4 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 
 - **28.12.2026** — создан пакет публикации AudioZavod в `publisher\audiozavod`: `README.md` (5 языков), `PLATFORMS.md`, фактологический бриф (`articles\analyst_brief.md`), черновики статей для VK и Дзена, заметки по площадкам, скриншоты (10 шт.), карточки программы. Факты сверены: версия 0.019, архив 478 610 067 байт, SHA-256 `716b4767…`, 127+13 тестов, 15 AI-модулей, 11 встроенных эффектов.
 - **28.12.2026** — опубликовано: GitHub-репозиторий `bolichik-hue/AudioZavod` и релиз `v0.019` с архивом `AudioZavod-0.019-win64.zip`; пост ВКонтакте https://vk.com/wall-191694388_6 (текст); лонгрид ВКонтакте https://vk.com/@bolik_online-audiozavod-0019-besplatnyi-audioredaktor-s-ai-dlya-windows-b (с обложкой); статья в Дзене https://dzen.ru/a/azJJs3pg7k3v80c8.
+- **28.12.2026** — к посту ВКонтакте https://vk.com/wall-191694388_6 добавлены 3 скриншота (editor.png, ai.png, transcript.png) через веб-интерфейс редактирования записи (CDP + DataTransfer, локальный CORS-сервер).
