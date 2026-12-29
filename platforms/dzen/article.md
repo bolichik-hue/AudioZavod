@@ -1,7 +1,7 @@
 # AudioZavod 0.026: как я сделал локальный аудиоредактор с AI на Python и ffmpeg
 
 Статус: обновлено под 0.026 (29.12.2026)
-Опубликовано: https://dzen.ru/a/azKRl-yI0kJ_3gdy
+Опубликовано: https://dzen.ru/a/azOjRhLaVicdCUbN
 Канал: «Болик онлайн» — https://dzen.ru/id/6b251228e135cb44ad39f178
 Обложка: `../../platforms/templates/article_audiozavod_dzen_1200x630.png` (запасной вариант — `../../platforms/templates/program_audiozavod_1200x630.png`)
 Скриншоты для вставки: `../../screenshots/editor.png`, `../../screenshots/ai.png`, `../../screenshots/transcript.png`, `../../screenshots/inspector.png`, `../../screenshots/export.png`, `../../screenshots/help.png`, `../../screenshots/updates.png`, `../../screenshots/toolbar.png`, `../../screenshots/theme-dark.png`, `../../screenshots/theme-light.png`
