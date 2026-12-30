@@ -1,6 +1,6 @@
 # AudioZavod — реестр площадок и оформления
 
-Обновлено: **29.12.2026** (версия 0.026)
+Обновлено: **30.12.2026** (версия 0.026)
 Рабочая папка: `publisher\audiozavod` · исходники программы: `..\..\Audio_zavod` · сайт: `..\..\bolik.online` · VK CLI: `..\..\vk.bolik.online`
 Фактологический бриф: `articles\analyst_brief.md` · фирменный стиль: `..\platforms\BRAND.md`
 
@@ -27,10 +27,10 @@
 
 | Площадка | Аккаунт / ссылка | Статус | Следующий шаг |
 |---|---|---|---|
-| Сайт каталога (bolik.online / soft.bolik.online) | https://bolik.online/audiozavod.php | Работает: версия 0.026, история 10 версий (0.017–0.026), блок скачивания — установщик, галерея 8 скриншотов (обновлены под 0.026 через `deploy.py --site-only`), онлайн-конвертер, счётчик Яндекс.Метрики № 115283958 | Тексты страницы отстают: 7 карточек AI-модулей вместо 15, нет VST2/MIDI/облака/спектрограммы/нового интерфейса |
+| Сайт каталога (bolik.online / soft.bolik.online) | https://bolik.online/audiozavod.php | Работает: версия 0.026, история 10 версий (0.017–0.026), блок скачивания — установщик, онлайн-конвертер, счётчик Яндекс.Метрики № 115283958. 30.12.2026 страница переписана на пользовательскую (возможности и фишки, без технических деталей) на 5 языках: разделы «Кому пригодится», «Монтаж и эффекты», «15 AI-модулей», «Правка по тексту», «Экспорт и громкость», «Полезные мелочи», «Интерфейс и языки», встроенные скриншоты в разделах, галерея 12 скриншотов (добавлены theme-dark, theme-light, help, toolbar); карточка в каталоге (index.php?slug=audiozavod) переведена на 5 языков (`audiozavod_card_i18n.php`, 5 скриншотов: editor, ai, transcript, export, inspector) и обновлена запись `software` в БД (короткое/полное описание, версия 0.026, файл, размер) | Поддерживать при релизах; при обновлении страницы синхронизировать `bolik.online\upload_fixed\audiozavod*.php` и `Audio_zavod\site_src` |
 | Манифест версий | https://bolik.online/Utilits/Audio_zavod/version.json | Работает: latest 0.026, 10 версий (0.017–0.026), совпадает с локальным `version.json` | — |
 | Установщик 0.026 | https://bolik.online/Utilits/Audio_zavod/AudioZavod-Setup-0.026.exe | 503 678 896 байт, SHA-256 `62bd5db2…` совпадает с манифестом (пересборка от 29.12.2026 14:34) | — |
-| GitHub — репозиторий | https://github.com/bolichik-hue/AudioZavod | Публичный: `README.md` (5 языков), `LICENSE`, `PLATFORMS.md`, `RELEASE_NOTES_0.026.md`, `articles/`, `platforms/`, `screenshots/` (12 новых скриншотов 0.026) | Social preview и описание репозитория при желании; поддерживать при релизах |
+| GitHub — репозиторий | https://github.com/bolichik-hue/AudioZavod | Публичный: `README.md` (5 языков, переписан 30.12.2026 с упором на возможности и фишки, скриншоты внутри каждого языкового раздела), `LICENSE`, `PLATFORMS.md`, `RELEASE_NOTES_0.026.md`, `articles/`, `platforms/`, `screenshots/` (12 новых скриншотов 0.026). Описание репозитория (About) и темы (topics) обновлены 30.12.2026 | Поддерживать при релизах |
 | GitHub — релизы | https://github.com/bolichik-hue/AudioZavod/releases | v0.026 (29.12.2026): `AudioZavod-Setup-0.026.exe` (503 678 896 байт); v0.024: `AudioZavod-Setup-0.024.exe`; v0.019: `AudioZavod-0.019-win64.zip` | — |
 | GitHub — Scoop bucket / Chocolatey / winget | https://github.com/bolichik-hue/scoop-bucket · `chocolatey-videotools` · `winget-pkgs` | Пакеты есть только для Video Tools | Для AudioZavod не готовились |
 | ВКонтакте — сообщество | https://vk.com/bolik_online · id `-191694388` | Пост-анонс 0.026 опубликован 29.12.2026: https://vk.com/wall-191694388_14 (3 скриншота: theme-dark.png, theme-light.png, editor.png); лонгрид 0.026 опубликован 29.12.2026 с обложкой: https://vk.com/@bolik_online-audiozavod-0026-obnovlennyi-interfeis-i-proslushivanie-s-mes ; статья 0.024 удалена; старые посты 0.019 (wall-191694388_6) и 0.024 (wall-191694388_11) остались в истории | — |
@@ -64,7 +64,7 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 
 | Файл | Что это |
 |---|---|
-| `README.md` | README для GitHub-репозитория (5 языков, 9 скриншотов, установка, SHA-256) — обновлён под 0.026 |
+| `README.md` | README для GitHub-репозитория (5 языков; возможности и фишки, скриншоты внутри разделов, ограничения, установка, SHA-256) — переписан 30.12.2026 |
 | `RELEASE_NOTES_0.026.md` | Заметки к релизу v0.026 |
 | `articles\analyst_brief.md` | Фактологический бриф (сверка 29.12.2026, версия 0.026) |
 | `articles\user_article.md` | Пользовательская статья (что умеет, преимущества, кому подойдёт; 0.026) — опубликована 29.12.2026 в VK и Дзене |
@@ -84,7 +84,9 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 
 - Страница программы: https://bolik.online/audiozavod.php (канонический URL — `soft.bolik.online/audiozavod.php`).
 - Манифест и файлы: `Utilits/Audio_zavod/` (в манифесте хранится до 10 версий, старые файлы удаляются при деплое).
-- На странице: описание, монтаж и эффекты, AI-модули (7 карточек — отстаёт от 15 в 0.026), онлайн-конвертер (ffmpeg.wasm, до 300 МБ, нормализация −14 LUFS), галерея 8 скриншотов (обновлены 29.12.2026 под 0.026), скачивание установщика, история 10 версий, SHA-256.
+- Страница (30.12.2026): пользовательское описание на 5 языках (ru/en/de/es/zh) — «Кому пригодится», «Монтаж и эффекты», «15 AI-модулей» (15 карточек), «Правка по тексту», «Экспорт и громкость», «Полезные мелочи», «Интерфейс и языки»; в разделах встроены скриншоты (editor, ai, transcript, export, theme-light, theme-dark, help); онлайн-конвертер (ffmpeg.wasm, до 300 МБ, нормализация −14 LUFS); галерея из 12 скриншотов (добавлены theme-dark, theme-light, help, toolbar); скачивание установщика, история 10 версий, SHA-256.
+- Исходники страницы: `..\bolik.online\upload_fixed\audiozavod.php`, `audiozavod.i18n.php`, `audiozavod_card_i18n.php`, `index.php`, `seo_meta.php` (копии синхронизированы в `Audio_zavod\site_src\audiozavod.php` и `audiozavod.i18n.php`; картинки темы — в `Audio_zavod\site_src\img\audiozavod\`). Выгружено 30.12.2026 напрямую по SSH/SCP в `REMOTE_ROOT` (/var/www/bolik/bolik.online), бэкап прежних файлов — `/tmp/az-site-backup-20261230` на VPS; `php -l` на сервере пройден.
+- Карточка каталога (`index.php?slug=audiozavod`): описания на 5 языках в `audiozavod_card_i18n.php` (возможности и фишки), 5 скриншотов (editor, ai, transcript, export, inspector; список в `index.php`), русские `short_desc`/`full_desc` и поля `version`/`file_size`/`download_url` в таблице `software` обновлены через PHP-скрипт 30.12.2026; SEO-описание в `seo_meta.php` обновлено.
 - Деплой: `Audio_zavod\scripts\deploy.py` — через SSH/SCP на VPS Beget (`/var/www/bolik/bolik.online/Utilits/Audio_zavod/`); скриншоты сайта выгружены командой `deploy.py --site-only` (29.12.2026).
 
 ### ВКонтакте
@@ -119,7 +121,7 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 - Релиз v0.024: https://github.com/bolichik-hue/AudioZavod/releases/tag/v0.024 — `AudioZavod-Setup-0.024.exe` (503 895 008 байт).
 - Релиз v0.019: https://github.com/bolichik-hue/AudioZavod/releases/tag/v0.019 — `AudioZavod-0.019-win64.zip` (478 610 067 байт).
 - Ссылка на последний релиз: https://github.com/bolichik-hue/AudioZavod/releases/latest .
-- Social preview и описание репозитория можно оформить в настройках (не задавались).
+- 30.12.2026: `README.md` переписан на 5 языках с упором на возможности и фишки (кому пригодится, монтаж и эффекты, 15 AI-модулей, правка по тексту, экспорт и громкость, интерфейс и языки, что нового в 0.026, честные ограничения, установка), скриншоты встроены в каждый языковой раздел. Описание репозитория: «AudioZavod — бесплатный аудиоредактор с AI для Windows: подкасты, озвучка, монтаж и плагины — локально, без подписок. Free local AI audio editor for Windows.»; темы: audio-editor, ai, whisper, demucs, podcast, tts, vst3, vst2, windows, freeware, music-production, audio-processing. Social preview — стандартный (custom не задавался).
 
 ## Как смотреть статистику скачиваний
 
@@ -155,6 +157,8 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 4. **Яндекс.Метрика** (счётчик № 115283958 на странице) — данные только в кабинете Метрики, из кода не читаются.
 
 ## Журнал изменений
+
+- **30.12.2026** — обновлены площадки, кроме VK и Дзена: (1) сайт bolik.online — страница `audiozavod.php` и `audiozavod.i18n.php` переписаны на пользовательские (возможности и фишки) на 5 языках, 15 AI-модулей, встроенные скриншоты в разделах, галерея 12 скриншотов; карточка каталога `audiozavod_card_i18n.php` (5 языков, 5 скриншотов, `index.php`) и запись `software` в БД для ru; `seo_meta.php`; (2) GitHub `bolichik-hue/AudioZavod` — `README.md` (5 языков, скриншоты внутри разделов), `PLATFORMS.md`, описание и темы репозитория. Тексты — `publisher\audiozavod\README.md`, `bolik.online\upload_fixed\audiozavod*.php`, `Audio_zavod\site_src\audiozavod*.php`.
 
 - **28.12.2026** — создан пакет публикации AudioZavod (0.019): README (5 языков), PLATFORMS, бриф, статьи VK/Дзен, скриншоты, карточки; опубликованы GitHub-репозиторий и релиз v0.019, пост и лонгрид VK, статья в Дзене.
 - **28.12.2026** — обновление под 0.024: README, бриф, статьи, обложки, скриншоты тем, RELEASE_NOTES; релиз v0.024, пост VK wall-191694388_11 (3 скриншота), лонгрид VK и статья в Дзене 0.024 (старые 0.019 удалены).
